@@ -1,0 +1,282 @@
+# title|industry|tier   (tier: luxury / premium / mass — my own subjective labelling, see README)
+Chanel|Luxury|luxury
+Gucci|Luxury|luxury
+Prada|Luxury|luxury
+Dior|Luxury|luxury
+Hermès|Luxury|luxury
+Louis Vuitton|Luxury|luxury
+Balenciaga|Luxury|luxury
+Burberry|Luxury|luxury
+Versace|Luxury|luxury
+Givenchy|Luxury|luxury
+Fendi|Luxury|luxury
+Valentino|Luxury|luxury
+Cartier|Luxury|luxury
+Tiffany & Co.|Luxury|luxury
+Bulgari|Luxury|luxury
+Rolex|Luxury|luxury
+Omega|Luxury|luxury
+Patek Philippe|Luxury|luxury
+Audemars Piguet|Luxury|luxury
+Tag Heuer|Luxury|luxury
+Moncler|Luxury|luxury
+Yves Saint Laurent|Luxury|luxury
+Saint Laurent|Luxury|luxury
+Bottega Veneta|Luxury|luxury
+Celine|Luxury|luxury
+Loewe|Luxury|luxury
+Alexander McQueen|Luxury|luxury
+Dolce & Gabbana|Luxury|luxury
+Ferrari|Automotive|luxury
+Lamborghini|Automotive|luxury
+Porsche|Automotive|luxury
+Rolls-Royce|Automotive|luxury
+Bentley|Automotive|luxury
+Maserati|Automotive|luxury
+Aston Martin|Automotive|luxury
+McLaren|Automotive|luxury
+Bugatti|Automotive|luxury
+Mercedes-Benz|Automotive|premium
+BMW|Automotive|premium
+Audi|Automotive|premium
+Tesla|Automotive|premium
+Volvo|Automotive|premium
+Jaguar|Automotive|premium
+Land Rover|Automotive|premium
+Lexus|Automotive|premium
+Mini|Automotive|premium
+Volkswagen|Automotive|mass
+Toyota|Automotive|mass
+Honda|Automotive|mass
+Ford|Automotive|mass
+Chevrolet|Automotive|mass
+Hyundai|Automotive|mass
+Kia|Automotive|mass
+Nissan|Automotive|mass
+Mazda|Automotive|mass
+Subaru|Automotive|mass
+Suzuki|Automotive|mass
+Tata Motors|Automotive|mass
+Mahindra|Automotive|mass
+Renault|Automotive|mass
+Peugeot|Automotive|mass
+Fiat|Automotive|mass
+Nike|Fashion|mass
+Adidas|Fashion|mass
+Puma|Fashion|mass
+Reebok|Fashion|mass
+New Balance|Fashion|mass
+Under Armour|Fashion|mass
+Asics|Fashion|mass
+Fila|Fashion|mass
+Converse|Fashion|mass
+Vans|Fashion|mass
+The North Face|Fashion|premium
+Patagonia|Fashion|premium
+Columbia Sportswear|Fashion|mass
+Lacoste|Fashion|premium
+Ralph Lauren|Fashion|premium
+Tommy Hilfiger|Fashion|premium
+Calvin Klein|Fashion|premium
+Levi's|Fashion|mass
+Zara|Fashion|mass
+H&M|Fashion|mass
+Uniqlo|Fashion|mass
+Gap|Fashion|mass
+Mango|Fashion|mass
+Bershka|Fashion|mass
+Pull&Bear|Fashion|mass
+Stradivarius|Fashion|mass
+Massimo Dutti|Fashion|premium
+Supreme|Fashion|premium
+Off-White|Fashion|luxury
+Jordan|Fashion|premium
+Champion|Fashion|mass
+Skechers|Fashion|mass
+Timberland|Fashion|premium
+Dr. Martens|Fashion|premium
+Crocs|Fashion|mass
+Ray-Ban|Fashion|premium
+Oakley|Fashion|premium
+Fossil|Fashion|mass
+Swatch|Fashion|mass
+Casio|Fashion|mass
+Michael Kors|Fashion|premium
+Coach|Fashion|premium
+Kate Spade New York|Fashion|premium
+Guess|Fashion|mass
+Diesel|Fashion|premium
+Hugo Boss|Fashion|premium
+Armani|Fashion|premium
+Sephora|Beauty|mass
+L'Oréal|Beauty|mass
+Estée Lauder|Beauty|premium
+Lancôme|Beauty|premium
+Maybelline|Beauty|mass
+Garnier|Beauty|mass
+Nivea|Beauty|mass
+Dove|Beauty|mass
+Olay|Beauty|mass
+Neutrogena|Beauty|mass
+Clinique|Beauty|premium
+MAC Cosmetics|Beauty|premium
+Fenty Beauty|Beauty|premium
+Huda Beauty|Beauty|premium
+Kylie Cosmetics|Beauty|premium
+Glossier|Beauty|premium
+The Body Shop|Beauty|mass
+Lush|Beauty|mass
+Revlon|Beauty|mass
+Avon|Beauty|mass
+Nykaa|Beauty|mass
+Mamaearth|Beauty|mass
+Himalaya|Beauty|mass
+Pantene|Beauty|mass
+Head & Shoulders|Beauty|mass
+Gillette|Beauty|mass
+Axe|Beauty|mass
+Old Spice|Beauty|mass
+Colgate|Beauty|mass
+Apple|Technology|premium
+Google|Technology|mass
+Microsoft|Technology|mass
+Samsung|Technology|mass
+Sony|Technology|mass
+Dell|Technology|mass
+HP|Technology|mass
+Lenovo|Technology|mass
+Asus|Technology|mass
+Acer|Technology|mass
+Intel|Technology|mass
+AMD|Technology|mass
+Nvidia|Technology|mass
+IBM|Technology|mass
+Oracle|Technology|mass
+Adobe|Technology|mass
+Salesforce|Technology|mass
+Meta|Technology|mass
+Amazon|Technology|mass
+Netflix|Technology|mass
+Spotify|Technology|mass
+Airbnb|Technology|mass
+Uber|Technology|mass
+OpenAI|Technology|mass
+Anthropic|Technology|mass
+Slack|Technology|mass
+Zoom|Technology|mass
+Dropbox|Technology|mass
+Shopify|Technology|mass
+Stripe|Technology|mass
+PayPal|Technology|mass
+Visa|Technology|mass
+Mastercard|Technology|mass
+Paytm|Technology|mass
+Flipkart|Technology|mass
+Zomato|Technology|mass
+Swiggy|Technology|mass
+Infosys|Technology|mass
+Tata Consultancy Services|Technology|mass
+Wipro|Technology|mass
+Xiaomi|Technology|mass
+OnePlus|Technology|mass
+Huawei|Technology|mass
+Nokia|Technology|mass
+LG|Technology|mass
+Canon|Technology|mass
+Nikon|Technology|mass
+GoPro|Technology|mass
+Bose|Technology|premium
+JBL|Technology|mass
+Beats by Dre|Technology|premium
+Logitech|Technology|mass
+Razer|Technology|mass
+PlayStation|Technology|mass
+Xbox|Technology|mass
+Nintendo|Technology|mass
+Coca-Cola|Food & Beverage|mass
+Pepsi|Food & Beverage|mass
+Sprite|Food & Beverage|mass
+Fanta|Food & Beverage|mass
+Red Bull|Food & Beverage|mass
+Monster Energy|Food & Beverage|mass
+Starbucks|Food & Beverage|mass
+Dunkin'|Food & Beverage|mass
+Costa Coffee|Food & Beverage|mass
+Nespresso|Food & Beverage|premium
+Nescafé|Food & Beverage|mass
+Lipton|Food & Beverage|mass
+McDonald's|Food & Beverage|mass
+Burger King|Food & Beverage|mass
+KFC|Food & Beverage|mass
+Subway|Food & Beverage|mass
+Domino's|Food & Beverage|mass
+Pizza Hut|Food & Beverage|mass
+Taco Bell|Food & Beverage|mass
+Wendy's|Food & Beverage|mass
+Five Guys|Food & Beverage|mass
+Chipotle|Food & Beverage|mass
+Papa John's|Food & Beverage|mass
+Nestlé|Food & Beverage|mass
+Kellogg's|Food & Beverage|mass
+Heinz|Food & Beverage|mass
+Cadbury|Food & Beverage|mass
+Hershey's|Food & Beverage|mass
+Mars|Food & Beverage|mass
+Oreo|Food & Beverage|mass
+Pringles|Food & Beverage|mass
+Lay's|Food & Beverage|mass
+M&M's|Food & Beverage|mass
+Kit Kat|Food & Beverage|mass
+Haldiram's|Food & Beverage|mass
+Amul|Food & Beverage|mass
+Parle|Food & Beverage|mass
+Heineken|Food & Beverage|mass
+Budweiser|Food & Beverage|mass
+Corona|Food & Beverage|mass
+Guinness|Food & Beverage|mass
+Jack Daniel's|Food & Beverage|premium
+Johnnie Walker|Food & Beverage|premium
+Absolut|Food & Beverage|premium
+Moët & Chandon|Food & Beverage|luxury
+Dom Pérignon|Food & Beverage|luxury
+Hennessy|Food & Beverage|luxury
+IKEA|Lifestyle|mass
+Lego|Lifestyle|mass
+Disney|Lifestyle|mass
+Marriott|Lifestyle|mass
+Hilton|Lifestyle|premium
+Four Seasons|Lifestyle|luxury
+Ritz-Carlton|Lifestyle|luxury
+Taj Hotels|Lifestyle|luxury
+Booking.com|Lifestyle|mass
+Emirates|Lifestyle|premium
+Qatar Airways|Lifestyle|premium
+Singapore Airlines|Lifestyle|premium
+Air India|Lifestyle|mass
+IndiGo|Lifestyle|mass
+Delta Air Lines|Lifestyle|mass
+Lufthansa|Lifestyle|mass
+Peloton|Lifestyle|premium
+Yoga Alliance|Lifestyle|mass
+Etsy|Lifestyle|mass
+Pinterest|Lifestyle|mass
+Instagram|Lifestyle|mass
+Snapchat|Lifestyle|mass
+TikTok|Lifestyle|mass
+Reddit|Lifestyle|mass
+Twitch|Lifestyle|mass
+YouTube|Lifestyle|mass
+WhatsApp|Lifestyle|mass
+Tinder|Lifestyle|mass
+Bumble|Lifestyle|mass
+Target|Lifestyle|mass
+Walmart|Lifestyle|mass
+Costco|Lifestyle|mass
+Tesco|Lifestyle|mass
+Carrefour|Lifestyle|mass
+Lidl|Lifestyle|mass
+Aldi|Lifestyle|mass
+Decathlon|Lifestyle|mass
+Harley-Davidson|Lifestyle|premium
+Royal Enfield|Lifestyle|premium
+Ducati|Lifestyle|luxury

@@ -1,0 +1,1180 @@
+# title|industry|tier -- expansion set (Simple Icons). Subjective labels; tier is only rated for Automotive/Fashion/Luxury, else 'unrated'.
+Samsung|Hardware & Electronics|unrated
+Sony|Hardware & Electronics|unrated
+Dell|Hardware & Electronics|unrated
+HP|Hardware & Electronics|unrated
+Lenovo|Hardware & Electronics|unrated
+Asus|Hardware & Electronics|unrated
+Acer|Hardware & Electronics|unrated
+Intel|Hardware & Electronics|unrated
+AMD|Hardware & Electronics|unrated
+Nvidia|Hardware & Electronics|unrated
+Xiaomi|Hardware & Electronics|unrated
+OnePlus|Hardware & Electronics|unrated
+Huawei|Hardware & Electronics|unrated
+Nokia|Hardware & Electronics|unrated
+LG|Hardware & Electronics|unrated
+Nikon|Hardware & Electronics|unrated
+Bose|Hardware & Electronics|unrated
+JBL|Hardware & Electronics|unrated
+Beats by Dre|Hardware & Electronics|unrated
+Logitech|Hardware & Electronics|unrated
+Razer|Hardware & Electronics|unrated
+Garmin|Hardware & Electronics|unrated
+Fitbit|Hardware & Electronics|unrated
+Sonos|Hardware & Electronics|unrated
+Bosch|Hardware & Electronics|unrated
+Siemens|Hardware & Electronics|unrated
+Instagram|Internet & Social|unrated
+Snapchat|Internet & Social|unrated
+TikTok|Internet & Social|unrated
+Reddit|Internet & Social|unrated
+Twitch|Internet & Social|unrated
+YouTube|Internet & Social|unrated
+WhatsApp|Internet & Social|unrated
+Tinder|Internet & Social|unrated
+Pinterest|Internet & Social|unrated
+Meta|Internet & Social|unrated
+Netflix|Internet & Social|unrated
+Spotify|Internet & Social|unrated
+Etsy|Internet & Social|unrated
+Strava|Internet & Social|unrated
+PlayStation|Gaming|unrated
+Xbox|Gaming|unrated
+Nintendo|Gaming|unrated
+Emirates|Mobility & Transport|unrated
+Qatar Airways|Mobility & Transport|unrated
+Singapore Airlines|Mobility & Transport|unrated
+Air India|Mobility & Transport|unrated
+IndiGo|Mobility & Transport|unrated
+Lufthansa|Mobility & Transport|unrated
+Qantas|Mobility & Transport|unrated
+Ryanair|Mobility & Transport|unrated
+easyJet|Mobility & Transport|unrated
+Uber|Mobility & Transport|unrated
+Ducati|Automotive|premium
+Vespa|Automotive|premium
+OpenAI|AI & Data|unrated
+Anthropic|AI & Data|unrated
+PayPal|Fintech & Crypto|unrated
+Visa|Fintech & Crypto|unrated
+Mastercard|Fintech & Crypto|unrated
+Paytm|Fintech & Crypto|unrated
+Stripe|Fintech & Crypto|unrated
+Revolut|Fintech & Crypto|unrated
+Wise|Fintech & Crypto|unrated
+KTM|Automotive|premium
+Husqvarna|Automotive|premium
+DS Automobiles|Automotive|premium
+Piaggio Group|Automotive|premium
+Rimac Automobili|Automotive|luxury
+DAF|Automotive|mass
+IVECO|Automotive|mass
+MAN|Automotive|mass
+Scania|Automotive|mass
+LADA|Automotive|mass
+MG|Automotive|mass
+Ram|Automotive|mass
+Vauxhall|Automotive|mass
+ŠKODA|Automotive|mass
+General Motors|Automotive|mass
+Yamaha Motor Corporation|Automotive|mass
+John Deere|Automotive|mass
+Caterpillar|Automotive|mass
+Oshkosh|Automotive|mass
+Bombardier|Automotive|mass
+Hyundai|Automotive|mass
+Tata|Automotive|mass
+Air Canada|Mobility & Transport|unrated
+Air China|Mobility & Transport|unrated
+Air France|Mobility & Transport|unrated
+AirAsia|Mobility & Transport|unrated
+American Airlines|Mobility & Transport|unrated
+ANA|Mobility & Transport|unrated
+British Airways|Mobility & Transport|unrated
+China Eastern Airlines|Mobility & Transport|unrated
+China Southern Airlines|Mobility & Transport|unrated
+Delta|Mobility & Transport|unrated
+Etihad Airways|Mobility & Transport|unrated
+Ethiopian Airlines|Mobility & Transport|unrated
+Japan Airlines|Mobility & Transport|unrated
+JetBlue|Mobility & Transport|unrated
+KLM|Mobility & Transport|unrated
+Saudia|Mobility & Transport|unrated
+Southwest Airlines|Mobility & Transport|unrated
+Turkish Airlines|Mobility & Transport|unrated
+United Airlines|Mobility & Transport|unrated
+Virgin Atlantic|Mobility & Transport|unrated
+Wizz Air|Mobility & Transport|unrated
+Iberia|Mobility & Transport|unrated
+Aeroflot|Mobility & Transport|unrated
+Aeroméxico|Mobility & Transport|unrated
+avianca|Mobility & Transport|unrated
+Copa Airlines|Mobility & Transport|unrated
+LOT Polish Airlines|Mobility & Transport|unrated
+Pegasus Airlines|Mobility & Transport|unrated
+Norwegian|Mobility & Transport|unrated
+Akasa Air|Mobility & Transport|unrated
+Air Transat|Mobility & Transport|unrated
+Air Serbia|Mobility & Transport|unrated
+S7 Airlines|Mobility & Transport|unrated
+Lion Air|Mobility & Transport|unrated
+TAROM|Mobility & Transport|unrated
+Airbus|Mobility & Transport|unrated
+Boeing|Mobility & Transport|unrated
+SpaceX|Mobility & Transport|unrated
+Deutsche Bahn|Mobility & Transport|unrated
+SNCF|Mobility & Transport|unrated
+National Rail|Mobility & Transport|unrated
+Nederlandse Spoorwegen|Mobility & Transport|unrated
+ÖBB|Mobility & Transport|unrated
+China Railway|Mobility & Transport|unrated
+JR Group|Mobility & Transport|unrated
+Beijing Subway|Mobility & Transport|unrated
+Shanghai Metro|Mobility & Transport|unrated
+Moscow Metro|Mobility & Transport|unrated
+Métro de Paris|Mobility & Transport|unrated
+Tokyo Metro|Mobility & Transport|unrated
+Cairo Metro|Mobility & Transport|unrated
+Transport for London|Mobility & Transport|unrated
+MTA|Mobility & Transport|unrated
+DHL|Mobility & Transport|unrated
+FedEx|Mobility & Transport|unrated
+UPS|Mobility & Transport|unrated
+USPS|Mobility & Transport|unrated
+DPD|Mobility & Transport|unrated
+Lyft|Mobility & Transport|unrated
+Waze|Mobility & Transport|unrated
+Grab|Mobility & Transport|unrated
+Gojek|Mobility & Transport|unrated
+TomTom|Mobility & Transport|unrated
+HERE|Mobility & Transport|unrated
+nextbike|Mobility & Transport|unrated
+Flightaware|Mobility & Transport|unrated
+BVG|Mobility & Transport|unrated
+Metro de Madrid|Mobility & Transport|unrated
+Guangzhou Metro|Mobility & Transport|unrated
+Shenzhen Metro|Mobility & Transport|unrated
+Transport for Ireland|Mobility & Transport|unrated
+São Paulo Metro|Mobility & Transport|unrated
+Karlsruher Verkehrsverbund|Mobility & Transport|unrated
+APM Terminals|Mobility & Transport|unrated
+Alienware|Hardware & Electronics|unrated
+Corsair|Hardware & Electronics|unrated
+Cooler Master|Hardware & Electronics|unrated
+Elgato|Hardware & Electronics|unrated
+Epson|Hardware & Electronics|unrated
+Fujifilm|Hardware & Electronics|unrated
+Fujitsu|Hardware & Electronics|unrated
+HTC|Hardware & Electronics|unrated
+Honor|Hardware & Electronics|unrated
+Kingston Technology|Hardware & Electronics|unrated
+Kyocera|Hardware & Electronics|unrated
+Leica|Hardware & Electronics|unrated
+MSI|Hardware & Electronics|unrated
+Motorola|Hardware & Electronics|unrated
+NZXT|Hardware & Electronics|unrated
+NETGEAR|Hardware & Electronics|unrated
+Panasonic|Hardware & Electronics|unrated
+Philips Hue|Hardware & Electronics|unrated
+Pioneer DJ|Hardware & Electronics|unrated
+Seagate|Hardware & Electronics|unrated
+Sennheiser|Hardware & Electronics|unrated
+Steelseries|Hardware & Electronics|unrated
+Synology|Hardware & Electronics|unrated
+TP-Link|Hardware & Electronics|unrated
+Toshiba|Hardware & Electronics|unrated
+Ubiquiti|Hardware & Electronics|unrated
+Wacom|Hardware & Electronics|unrated
+Yamaha Corporation|Hardware & Electronics|unrated
+Zebra Technologies|Hardware & Electronics|unrated
+DJI|Hardware & Electronics|unrated
+Insta360|Hardware & Electronics|unrated
+Denon|Hardware & Electronics|unrated
+Dolby|Hardware & Electronics|unrated
+Audio-Technica|Hardware & Electronics|unrated
+Bambu Lab|Hardware & Electronics|unrated
+Creality|Hardware & Electronics|unrated
+Raspberry Pi|Hardware & Electronics|unrated
+Arduino|Hardware & Electronics|unrated
+Espressif|Hardware & Electronics|unrated
+Qualcomm|Hardware & Electronics|unrated
+Broadcom|Hardware & Electronics|unrated
+Arm|Hardware & Electronics|unrated
+MediaTek|Hardware & Electronics|unrated
+Snapdragon|Hardware & Electronics|unrated
+NXP|Hardware & Electronics|unrated
+STMicroelectronics|Hardware & Electronics|unrated
+Nordic Semiconductor|Hardware & Electronics|unrated
+SiFive|Hardware & Electronics|unrated
+Hitachi|Hardware & Electronics|unrated
+NEC|Hardware & Electronics|unrated
+Ericsson|Hardware & Electronics|unrated
+Vestel|Hardware & Electronics|unrated
+Meizu|Hardware & Electronics|unrated
+OPPO|Hardware & Electronics|unrated
+vivo|Hardware & Electronics|unrated
+Fairphone|Hardware & Electronics|unrated
+Framework|Hardware & Electronics|unrated
+System76|Hardware & Electronics|unrated
+Purism|Hardware & Electronics|unrated
+ThinkPad|Hardware & Electronics|unrated
+Oculus|Hardware & Electronics|unrated
+HTC Vive|Hardware & Electronics|unrated
+Wyze|Hardware & Electronics|unrated
+Ring|Hardware & Electronics|unrated
+Arlo|Hardware & Electronics|unrated
+Ecovacs|Hardware & Electronics|unrated
+iRobot|Hardware & Electronics|unrated
+Kodak|Hardware & Electronics|unrated
+Blackmagic Design|Hardware & Electronics|unrated
+Peak Design|Hardware & Electronics|unrated
+Anycubic|Hardware & Electronics|unrated
+Flashforge|Hardware & Electronics|unrated
+Elegoo|Hardware & Electronics|unrated
+MakerBot|Hardware & Electronics|unrated
+Supermicro|Hardware & Electronics|unrated
+QNAP|Hardware & Electronics|unrated
+Linksys|Hardware & Electronics|unrated
+MikroTik|Hardware & Electronics|unrated
+Keenetic|Hardware & Electronics|unrated
+AVM|Hardware & Electronics|unrated
+FRITZ!|Hardware & Electronics|unrated
+Imou|Hardware & Electronics|unrated
+TourBox|Hardware & Electronics|unrated
+Godox|Hardware & Electronics|unrated
+Celestron|Hardware & Electronics|unrated
+Fluke|Hardware & Electronics|unrated
+GL.iNet|Hardware & Electronics|unrated
+Tamiya|Hardware & Electronics|unrated
+Redragon|Hardware & Electronics|unrated
+HyperX|Hardware & Electronics|unrated
+Republic of Gamers|Hardware & Electronics|unrated
+DeepCool|Hardware & Electronics|unrated
+M5Stack|Hardware & Electronics|unrated
+SparkFun|Hardware & Electronics|unrated
+Adafruit|Hardware & Electronics|unrated
+Victron Energy|Hardware & Electronics|unrated
+Shelly|Hardware & Electronics|unrated
+Twinkly|Hardware & Electronics|unrated
+LIFX|Hardware & Electronics|unrated
+Kasa Smart|Hardware & Electronics|unrated
+SmartThings|Hardware & Electronics|unrated
+Tile|Hardware & Electronics|unrated
+Steam|Gaming|unrated
+Epic Games|Gaming|unrated
+Ubisoft|Gaming|unrated
+EA|Gaming|unrated
+Activision|Gaming|unrated
+Battle.net|Gaming|unrated
+Riot Games|Gaming|unrated
+Valve|Gaming|unrated
+Rockstar Games|Gaming|unrated
+Square Enix|Gaming|unrated
+Sega|Gaming|unrated
+Atari|Gaming|unrated
+Konami|Gaming|unrated
+CD Projekt|Gaming|unrated
+Bungie|Gaming|unrated
+Roblox|Gaming|unrated
+Fortnite|Gaming|unrated
+League of Legends|Gaming|unrated
+Valorant|Gaming|unrated
+Counter-Strike|Gaming|unrated
+Dota 2|Gaming|unrated
+PUBG|Gaming|unrated
+GOG.com|Gaming|unrated
+Itch.io|Gaming|unrated
+Humble Bundle|Gaming|unrated
+Unity|Gaming|unrated
+Unreal Engine|Gaming|unrated
+Godot Engine|Gaming|unrated
+Gamemaker|Gaming|unrated
+Supercell|Gaming|unrated
+Gameloft|Gaming|unrated
+Paradox Interactive|Gaming|unrated
+Take-Two Interactive Software|Gaming|unrated
+Remedy Entertainment|Gaming|unrated
+Bohemia Interactive|Gaming|unrated
+NEXON|Gaming|unrated
+miHoYo|Gaming|unrated
+Stadia|Gaming|unrated
+Steam Deck|Gaming|unrated
+Origin|Gaming|unrated
+Facepunch|Gaming|unrated
+FiveM|Gaming|unrated
+Heroic Games Launcher|Gaming|unrated
+Lutris|Gaming|unrated
+Roblox Studio|Gaming|unrated
+Treyarch|Gaming|unrated
+Embark|Gaming|unrated
+Private Division|Gaming|unrated
+Game Science|Gaming|unrated
+Red Candle Games|Gaming|unrated
+Legacy Games|Gaming|unrated
+Cocos|Gaming|unrated
+Construct 3|Gaming|unrated
+Stencyl|Gaming|unrated
+Ren'Py|Gaming|unrated
+PlayCanvas|Gaming|unrated
+Bevy|Gaming|unrated
+MonoGame|Gaming|unrated
+Raylib|Gaming|unrated
+Luanti|Gaming|unrated
+Wwise|Gaming|unrated
+FMOD|Gaming|unrated
+Source Engine|Gaming|unrated
+CRYENGINE|Gaming|unrated
+Spine|Gaming|unrated
+Aseprite|Gaming|unrated
+Facebook Gaming|Gaming|unrated
+YouTube Gaming|Gaming|unrated
+Kongregate|Gaming|unrated
+Game Jolt|Gaming|unrated
+CurseForge|Gaming|unrated
+Modrinth|Gaming|unrated
+Thunderstore|Gaming|unrated
+RetroArch|Gaming|unrated
+RetroPie|Gaming|unrated
+Dolphin|Gaming|unrated
+PCGamingWiki|Gaming|unrated
+OpenCritic|Gaming|unrated
+Metacritic|Gaming|unrated
+IGDB|Gaming|unrated
+IGN|Gaming|unrated
+FACEIT|Gaming|unrated
+ESEA|Gaming|unrated
+ESLGaming|Gaming|unrated
+Streamlabs|Gaming|unrated
+XSplit|Gaming|unrated
+OBS Studio|Gaming|unrated
+THE FINALS|Gaming|unrated
+Undertale|Gaming|unrated
+Critical Role|Gaming|unrated
+Dungeons & Dragons|Gaming|unrated
+Roll20|Gaming|unrated
+BoardGameGeek|Gaming|unrated
+Foundry Virtual Tabletop|Gaming|unrated
+Retro Achievements|Gaming|unrated
+SideQuest|Gaming|unrated
+VRChat|Gaming|unrated
+osu!|Gaming|unrated
+start.gg|Gaming|unrated
+Facebook|Internet & Social|unrated
+Messenger|Internet & Social|unrated
+Threads|Internet & Social|unrated
+X|Internet & Social|unrated
+Tumblr|Internet & Social|unrated
+Discord|Internet & Social|unrated
+Telegram|Internet & Social|unrated
+Signal|Internet & Social|unrated
+WeChat|Internet & Social|unrated
+QQ|Internet & Social|unrated
+LINE|Internet & Social|unrated
+Viber|Internet & Social|unrated
+Kakao|Internet & Social|unrated
+KakaoTalk|Internet & Social|unrated
+VK|Internet & Social|unrated
+Sina Weibo|Internet & Social|unrated
+Douban|Internet & Social|unrated
+Bilibili|Internet & Social|unrated
+Mastodon|Internet & Social|unrated
+Bluesky|Internet & Social|unrated
+Medium|Internet & Social|unrated
+Quora|Internet & Social|unrated
+Stack Overflow|Internet & Social|unrated
+Stack Exchange|Internet & Social|unrated
+Flickr|Internet & Social|unrated
+Imgur|Internet & Social|unrated
+Vimeo|Internet & Social|unrated
+Dailymotion|Internet & Social|unrated
+SoundCloud|Internet & Social|unrated
+Bandcamp|Internet & Social|unrated
+Last.fm|Internet & Social|unrated
+TIDAL|Internet & Social|unrated
+Deezer|Internet & Social|unrated
+Apple Music|Internet & Social|unrated
+Pandora|Internet & Social|unrated
+Shazam|Internet & Social|unrated
+Kick|Internet & Social|unrated
+Patreon|Internet & Social|unrated
+Ko-fi|Internet & Social|unrated
+Buy Me A Coffee|Internet & Social|unrated
+Substack|Internet & Social|unrated
+Wikipedia|Internet & Social|unrated
+Yelp|Internet & Social|unrated
+Tripadvisor|Internet & Social|unrated
+Expedia|Internet & Social|unrated
+Trip.com|Internet & Social|unrated
+eBay|Internet & Social|unrated
+AliExpress|Internet & Social|unrated
+Alibaba.com|Internet & Social|unrated
+Shopee|Internet & Social|unrated
+Taobao|Internet & Social|unrated
+Wish|Internet & Social|unrated
+Vinted|Internet & Social|unrated
+Fiverr|Internet & Social|unrated
+Upwork|Internet & Social|unrated
+Freelancer|Internet & Social|unrated
+Indeed|Internet & Social|unrated
+Glassdoor|Internet & Social|unrated
+Zillow|Internet & Social|unrated
+HBO|Internet & Social|unrated
+Crunchyroll|Internet & Social|unrated
+Behance|Internet & Social|unrated
+Dribbble|Internet & Social|unrated
+DeviantArt|Internet & Social|unrated
+ArtStation|Internet & Social|unrated
+500px|Internet & Social|unrated
+Unsplash|Internet & Social|unrated
+Pexels|Internet & Social|unrated
+Pixabay|Internet & Social|unrated
+Giphy|Internet & Social|unrated
+GIPHY|Internet & Social|unrated
+Goodreads|Internet & Social|unrated
+Letterboxd|Internet & Social|unrated
+IMDb|Internet & Social|unrated
+Rotten Tomatoes|Internet & Social|unrated
+Mixcloud|Internet & Social|unrated
+Audiomack|Internet & Social|unrated
+Napster|Internet & Social|unrated
+iHeartRadio|Internet & Social|unrated
+Audible|Internet & Social|unrated
+Wattpad|Internet & Social|unrated
+Archive of Our Own|Internet & Social|unrated
+Fandom|Internet & Social|unrated
+9GAG|Internet & Social|unrated
+4chan|Internet & Social|unrated
+Digg|Internet & Social|unrated
+Slashdot|Internet & Social|unrated
+BuzzFeed|Internet & Social|unrated
+Flipboard|Internet & Social|unrated
+Feedly|Internet & Social|unrated
+Pocket Casts|Internet & Social|unrated
+Overcast|Internet & Social|unrated
+Castbox|Internet & Social|unrated
+Meetup|Internet & Social|unrated
+Nextdoor|Internet & Social|unrated
+Foursquare|Internet & Social|unrated
+Badoo|Internet & Social|unrated
+MeWe|Internet & Social|unrated
+Minds|Internet & Social|unrated
+Odysee|Internet & Social|unrated
+Rumble|Internet & Social|unrated
+PeerTube|Internet & Social|unrated
+Lemmy|Internet & Social|unrated
+Misskey|Internet & Social|unrated
+Pixelfed|Internet & Social|unrated
+Clubhouse|Internet & Social|unrated
+BeReal|Internet & Social|unrated
+Kuaishou|Internet & Social|unrated
+Xiaohongshu|Internet & Social|unrated
+Zhihu|Internet & Social|unrated
+Naver|Internet & Social|unrated
+Zalo|Internet & Social|unrated
+ICQ|Internet & Social|unrated
+Pixiv|Internet & Social|unrated
+niconico|Internet & Social|unrated
+Tistory|Internet & Social|unrated
+Blogger|Internet & Social|unrated
+LiveJournal|Internet & Social|unrated
+Trivago|Internet & Social|unrated
+trivago|Internet & Social|unrated
+Hotels.com|Internet & Social|unrated
+Klook|Internet & Social|unrated
+Gumtree|Internet & Social|unrated
+Redbubble|Internet & Social|unrated
+Zazzle|Internet & Social|unrated
+Threadless|Internet & Social|unrated
+Society6|Internet & Social|unrated
+Spreadshirt|Internet & Social|unrated
+StockX|Internet & Social|unrated
+Groupon|Internet & Social|unrated
+Instacart|Internet & Social|unrated
+DoorDash|Internet & Social|unrated
+Deliveroo|Internet & Social|unrated
+Just Eat|Internet & Social|unrated
+Uber Eats|Internet & Social|unrated
+Foodpanda|Internet & Social|unrated
+foodpanda|Internet & Social|unrated
+Glovo|Internet & Social|unrated
+Postmates|Internet & Social|unrated
+Allegro|Internet & Social|unrated
+Mercado Pago|Internet & Social|unrated
+Meituan|Internet & Social|unrated
+BookMyShow|Internet & Social|unrated
+Ticketmaster|Internet & Social|unrated
+StubHub|Internet & Social|unrated
+SeatGeek|Internet & Social|unrated
+Songkick|Internet & Social|unrated
+Bandsintown|Internet & Social|unrated
+Tomorrowland|Internet & Social|unrated
+Coinbase|Fintech & Crypto|unrated
+Binance|Fintech & Crypto|unrated
+Bitcoin|Fintech & Crypto|unrated
+Ethereum|Fintech & Crypto|unrated
+Litecoin|Fintech & Crypto|unrated
+Dogecoin|Fintech & Crypto|unrated
+Solana|Fintech & Crypto|unrated
+Cardano|Fintech & Crypto|unrated
+Polkadot|Fintech & Crypto|unrated
+XRP|Fintech & Crypto|unrated
+Monero|Fintech & Crypto|unrated
+Tether|Fintech & Crypto|unrated
+Chainlink|Fintech & Crypto|unrated
+Klarna|Fintech & Crypto|unrated
+Square|Fintech & Crypto|unrated
+Cash App|Fintech & Crypto|unrated
+Venmo|Fintech & Crypto|unrated
+Zelle|Fintech & Crypto|unrated
+Robinhood|Fintech & Crypto|unrated
+Monzo|Fintech & Crypto|unrated
+N26|Fintech & Crypto|unrated
+Nubank|Fintech & Crypto|unrated
+Adyen|Fintech & Crypto|unrated
+Payoneer|Fintech & Crypto|unrated
+Razorpay|Fintech & Crypto|unrated
+PhonePe|Fintech & Crypto|unrated
+Google Pay|Fintech & Crypto|unrated
+Apple Pay|Fintech & Crypto|unrated
+American Express|Fintech & Crypto|unrated
+Discover|Fintech & Crypto|unrated
+JCB|Fintech & Crypto|unrated
+Diners Club|Fintech & Crypto|unrated
+Alipay|Fintech & Crypto|unrated
+Western Union|Fintech & Crypto|unrated
+MoneyGram|Fintech & Crypto|unrated
+Stellar|Fintech & Crypto|unrated
+Algorand|Fintech & Crypto|unrated
+Bitcoin Cash|Fintech & Crypto|unrated
+Bitcoin SV|Fintech & Crypto|unrated
+Dash|Fintech & Crypto|unrated
+Zcash|Fintech & Crypto|unrated
+OKX|Fintech & Crypto|unrated
+KuCoin|Fintech & Crypto|unrated
+BNB Chain|Fintech & Crypto|unrated
+Polygon|Fintech & Crypto|unrated
+Optimism|Fintech & Crypto|unrated
+OpenSea|Fintech & Crypto|unrated
+Rarible|Fintech & Crypto|unrated
+Trezor|Fintech & Crypto|unrated
+WalletConnect|Fintech & Crypto|unrated
+Ripple|Fintech & Crypto|unrated
+Fantom|Fintech & Crypto|unrated
+Hedera|Fintech & Crypto|unrated
+IOTA|Fintech & Crypto|unrated
+NEAR|Fintech & Crypto|unrated
+Sui|Fintech & Crypto|unrated
+TON|Fintech & Crypto|unrated
+Decentraland|Fintech & Crypto|unrated
+Basic Attention Token|Fintech & Crypto|unrated
+WazirX|Fintech & Crypto|unrated
+ZebPay|Fintech & Crypto|unrated
+Zerodha|Fintech & Crypto|unrated
+Afterpay|Fintech & Crypto|unrated
+Paysafe|Fintech & Crypto|unrated
+Paychex|Fintech & Crypto|unrated
+Elavon|Fintech & Crypto|unrated
+Braintree|Fintech & Crypto|unrated
+Paddle|Fintech & Crypto|unrated
+Lemon Squeezy|Fintech & Crypto|unrated
+Gumroad|Fintech & Crypto|unrated
+Xendit|Fintech & Crypto|unrated
+Viva Wallet|Fintech & Crypto|unrated
+SumUp|Fintech & Crypto|unrated
+Fawry|Fintech & Crypto|unrated
+PicPay|Fintech & Crypto|unrated
+Pix|Fintech & Crypto|unrated
+PagSeguro|Fintech & Crypto|unrated
+Contactless Payment|Fintech & Crypto|unrated
+QIWI|Fintech & Crypto|unrated
+WebMoney|Fintech & Crypto|unrated
+Intuit|Fintech & Crypto|unrated
+QuickBooks|Fintech & Crypto|unrated
+Xero|Fintech & Crypto|unrated
+Expensify|Fintech & Crypto|unrated
+Brex|Fintech & Crypto|unrated
+Starling Bank|Fintech & Crypto|unrated
+bunq|Fintech & Crypto|unrated
+Lydia|Fintech & Crypto|unrated
+Zilch|Fintech & Crypto|unrated
+Uphold|Fintech & Crypto|unrated
+YouHodler|Fintech & Crypto|unrated
+Fineco|Fintech & Crypto|unrated
+Commerzbank|Fintech & Crypto|unrated
+Deutsche Bank|Fintech & Crypto|unrated
+HSBC|Fintech & Crypto|unrated
+Barclays|Fintech & Crypto|unrated
+Chase|Fintech & Crypto|unrated
+Wells Fargo|Fintech & Crypto|unrated
+Bank of America|Fintech & Crypto|unrated
+Goldman Sachs|Fintech & Crypto|unrated
+Axis Bank|Fintech & Crypto|unrated
+HDFC Bank|Fintech & Crypto|unrated
+ICICI Bank|Fintech & Crypto|unrated
+CaixaBank|Fintech & Crypto|unrated
+AIB|Fintech & Crypto|unrated
+Claude|AI & Data|unrated
+Google Gemini|AI & Data|unrated
+Perplexity|AI & Data|unrated
+Mistral AI|AI & Data|unrated
+DeepSeek|AI & Data|unrated
+Hugging Face|AI & Data|unrated
+ElevenLabs|AI & Data|unrated
+DeepL|AI & Data|unrated
+Grammarly|AI & Data|unrated
+Replit|AI & Data|unrated
+Cursor|AI & Data|unrated
+GitHub Copilot|AI & Data|unrated
+Kimi|AI & Data|unrated
+Z.ai|AI & Data|unrated
+Cline|AI & Data|unrated
+CrewAI|AI & Data|unrated
+LM Studio|AI & Data|unrated
+OpenRouter|AI & Data|unrated
+Poe|AI & Data|unrated
+Suno|AI & Data|unrated
+QWen|AI & Data|unrated
+MiniMax|AI & Data|unrated
+Replicate|AI & Data|unrated
+Roboflow|AI & Data|unrated
+Ollama|AI & Data|unrated
+MLflow|AI & Data|unrated
+Kaggle|AI & Data|unrated
+OpenCV|AI & Data|unrated
+Streamlit|AI & Data|unrated
+Gradio|AI & Data|unrated
+Polars|AI & Data|unrated
+spaCy|AI & Data|unrated
+TensorFlow|AI & Data|unrated
+PyTorch|AI & Data|unrated
+Keras|AI & Data|unrated
+scikit-learn|AI & Data|unrated
+pandas|AI & Data|unrated
+NumPy|AI & Data|unrated
+SciPy|AI & Data|unrated
+Jupyter|AI & Data|unrated
+Anaconda|AI & Data|unrated
+LangChain|AI & Data|unrated
+Databricks|AI & Data|unrated
+Snowflake|AI & Data|unrated
+Apache Spark|AI & Data|unrated
+Apache Kafka|AI & Data|unrated
+Apache Airflow|AI & Data|unrated
+Apache Hadoop|AI & Data|unrated
+DeepMind|AI & Data|unrated
+Meta AI|AI & Data|unrated
+Moonshot AI|AI & Data|unrated
+Clarifai|AI & Data|unrated
+Weights & Biases|AI & Data|unrated
+Dataiku|AI & Data|unrated
+Qdrant|AI & Data|unrated
+Milvus|AI & Data|unrated
+Zilliz|AI & Data|unrated
+Ultralytics|AI & Data|unrated
+ONNX|AI & Data|unrated
+PaddlePaddle|AI & Data|unrated
+ModelScope|AI & Data|unrated
+MediaPipe|AI & Data|unrated
+Optuna|AI & Data|unrated
+Ray|AI & Data|unrated
+Prefect|AI & Data|unrated
+Dask|AI & Data|unrated
+Plotly|AI & Data|unrated
+Observable|AI & Data|unrated
+Metabase|AI & Data|unrated
+Grafana|AI & Data|unrated
+Kibana|AI & Data|unrated
+Elastic|AI & Data|unrated
+Splunk|AI & Data|unrated
+Looker|AI & Data|unrated
+Qlik|AI & Data|unrated
+Teradata|AI & Data|unrated
+Cloudera|AI & Data|unrated
+Talend|AI & Data|unrated
+Airbyte|AI & Data|unrated
+Matillion|AI & Data|unrated
+Neptune|AI & Data|unrated
+Activeloop|AI & Data|unrated
+Deepgram|AI & Data|unrated
+Deepnote|AI & Data|unrated
+Langflow|AI & Data|unrated
+LangGraph|AI & Data|unrated
+Dify|AI & Data|unrated
+Coze|AI & Data|unrated
+Kedro|AI & Data|unrated
+tinygrad|AI & Data|unrated
+vLLM|AI & Data|unrated
+Windsurf|AI & Data|unrated
+Qodo|AI & Data|unrated
+CodeRabbit|AI & Data|unrated
+CodeBuddy|AI & Data|unrated
+OpenCode|AI & Data|unrated
+Fish Audio|AI & Data|unrated
+Rime|AI & Data|unrated
+AI SDK|AI & Data|unrated
+Model Context Protocol|AI & Data|unrated
+NotebookLM|AI & Data|unrated
+Google Colab|AI & Data|unrated
+Paperspace|AI & Data|unrated
+Modal|AI & Data|unrated
+Lightning|AI & Data|unrated
+Gurobi|AI & Data|unrated
+Wolfram|AI & Data|unrated
+Wolfram Mathematica|AI & Data|unrated
+SageMath|AI & Data|unrated
+Scilab|AI & Data|unrated
+Octave|AI & Data|unrated
+Tidyverse|AI & Data|unrated
+Posit|AI & Data|unrated
+RStudio IDE|AI & Data|unrated
+Bioconductor|AI & Data|unrated
+KNIME|AI & Data|unrated
+Vowpal Wabbit|AI & Data|unrated
+Modin|AI & Data|unrated
+PyG|AI & Data|unrated
+Ludwig|AI & Data|unrated
+Haystack|AI & Data|unrated
+Rasa|AI & Data|unrated
+ChatBot|AI & Data|unrated
+Linux|Operating Systems|unrated
+Ubuntu|Operating Systems|unrated
+Debian|Operating Systems|unrated
+Fedora|Operating Systems|unrated
+Arch Linux|Operating Systems|unrated
+Linux Mint|Operating Systems|unrated
+Manjaro|Operating Systems|unrated
+openSUSE|Operating Systems|unrated
+CentOS|Operating Systems|unrated
+Red Hat|Operating Systems|unrated
+AlmaLinux|Operating Systems|unrated
+Rocky Linux|Operating Systems|unrated
+Alpine Linux|Operating Systems|unrated
+Gentoo|Operating Systems|unrated
+NixOS|Operating Systems|unrated
+Kali Linux|Operating Systems|unrated
+Pop!_OS|Operating Systems|unrated
+elementary|Operating Systems|unrated
+Zorin|Operating Systems|unrated
+Void Linux|Operating Systems|unrated
+FreeBSD|Operating Systems|unrated
+OpenBSD|Operating Systems|unrated
+NetBSD|Operating Systems|unrated
+Android|Operating Systems|unrated
+iOS|Operating Systems|unrated
+macOS|Operating Systems|unrated
+Tails|Operating Systems|unrated
+Qubes OS|Operating Systems|unrated
+GNOME|Operating Systems|unrated
+KDE Plasma|Operating Systems|unrated
+XFCE|Operating Systems|unrated
+Wayland|Operating Systems|unrated
+X.Org|Operating Systems|unrated
+Kubuntu|Operating Systems|unrated
+Xubuntu|Operating Systems|unrated
+Lubuntu|Operating Systems|unrated
+EndeavourOS|Operating Systems|unrated
+Garuda Linux|Operating Systems|unrated
+MX Linux|Operating Systems|unrated
+Slackware|Operating Systems|unrated
+Solus|Operating Systems|unrated
+SUSE|Operating Systems|unrated
+Linux Containers|Operating Systems|unrated
+HarmonyOS|Operating Systems|unrated
+KaiOS|Operating Systems|unrated
+Sailfish OS|Operating Systems|unrated
+LineageOS|Operating Systems|unrated
+GrapheneOS|Operating Systems|unrated
+Wear OS|Operating Systems|unrated
+Android Auto|Operating Systems|unrated
+Parrot Security|Operating Systems|unrated
+TrueNAS|Operating Systems|unrated
+Proxmox|Operating Systems|unrated
+Unraid|Operating Systems|unrated
+OPNsense|Operating Systems|unrated
+pfSense|Operating Systems|unrated
+OpenWrt|Operating Systems|unrated
+ReactOS|Operating Systems|unrated
+Artix Linux|Operating Systems|unrated
+Asahi Linux|Operating Systems|unrated
+Devuan|Operating Systems|unrated
+CachyOS|Operating Systems|unrated
+Nobara Linux|Operating Systems|unrated
+Ubuntu MATE|Operating Systems|unrated
+KDE neon|Operating Systems|unrated
+Cinnamon|Operating Systems|unrated
+FreeNAS|Operating Systems|unrated
+Resurrection Remix OS|Operating Systems|unrated
+Android Studio|Operating Systems|unrated
+Apple TV|Operating Systems|unrated
+Google TV|Operating Systems|unrated
+Roku|Operating Systems|unrated
+deepin|Operating Systems|unrated
+Torizon|Operating Systems|unrated
+Haiku|Operating Systems|unrated
+C|Software & Dev Tools|unrated
+C++|Software & Dev Tools|unrated
+Go|Software & Dev Tools|unrated
+Rust|Software & Dev Tools|unrated
+Python|Software & Dev Tools|unrated
+JavaScript|Software & Dev Tools|unrated
+TypeScript|Software & Dev Tools|unrated
+Ruby|Software & Dev Tools|unrated
+PHP|Software & Dev Tools|unrated
+Swift|Software & Dev Tools|unrated
+Kotlin|Software & Dev Tools|unrated
+Dart|Software & Dev Tools|unrated
+Scala|Software & Dev Tools|unrated
+Haskell|Software & Dev Tools|unrated
+Elixir|Software & Dev Tools|unrated
+Erlang|Software & Dev Tools|unrated
+Clojure|Software & Dev Tools|unrated
+Julia|Software & Dev Tools|unrated
+R|Software & Dev Tools|unrated
+Perl|Software & Dev Tools|unrated
+Lua|Software & Dev Tools|unrated
+Zig|Software & Dev Tools|unrated
+Nim|Software & Dev Tools|unrated
+Crystal|Software & Dev Tools|unrated
+OCaml|Software & Dev Tools|unrated
+Racket|Software & Dev Tools|unrated
+Fortran|Software & Dev Tools|unrated
+Apache Groovy|Software & Dev Tools|unrated
+Solidity|Software & Dev Tools|unrated
+Gleam|Software & Dev Tools|unrated
+Elm|Software & Dev Tools|unrated
+F#|Software & Dev Tools|unrated
+D|Software & Dev Tools|unrated
+V|Software & Dev Tools|unrated
+CoffeeScript|Software & Dev Tools|unrated
+Delphi|Software & Dev Tools|unrated
+Haxe|Software & Dev Tools|unrated
+Vala|Software & Dev Tools|unrated
+ReScript|Software & Dev Tools|unrated
+PureScript|Software & Dev Tools|unrated
+Reason|Software & Dev Tools|unrated
+Markdown|Software & Dev Tools|unrated
+GraphQL|Software & Dev Tools|unrated
+WebAssembly|Software & Dev Tools|unrated
+HTML5|Software & Dev Tools|unrated
+CSS|Software & Dev Tools|unrated
+Sass|Software & Dev Tools|unrated
+Less|Software & Dev Tools|unrated
+Stylus|Software & Dev Tools|unrated
+LaTeX|Software & Dev Tools|unrated
+Bun|Software & Dev Tools|unrated
+Deno|Software & Dev Tools|unrated
+Node.js|Software & Dev Tools|unrated
+OpenJDK|Software & Dev Tools|unrated
+.NET|Software & Dev Tools|unrated
+React|Software & Dev Tools|unrated
+Angular|Software & Dev Tools|unrated
+Vue.js|Software & Dev Tools|unrated
+Svelte|Software & Dev Tools|unrated
+Next.js|Software & Dev Tools|unrated
+Nuxt|Software & Dev Tools|unrated
+Astro|Software & Dev Tools|unrated
+Remix|Software & Dev Tools|unrated
+Gatsby|Software & Dev Tools|unrated
+Solid|Software & Dev Tools|unrated
+Preact|Software & Dev Tools|unrated
+Qwik|Software & Dev Tools|unrated
+Ember.js|Software & Dev Tools|unrated
+Backbone.js|Software & Dev Tools|unrated
+jQuery|Software & Dev Tools|unrated
+Alpine.js|Software & Dev Tools|unrated
+htmx|Software & Dev Tools|unrated
+Django|Software & Dev Tools|unrated
+Flask|Software & Dev Tools|unrated
+FastAPI|Software & Dev Tools|unrated
+Express|Software & Dev Tools|unrated
+NestJS|Software & Dev Tools|unrated
+Fastify|Software & Dev Tools|unrated
+Koa|Software & Dev Tools|unrated
+Laravel|Software & Dev Tools|unrated
+Symfony|Software & Dev Tools|unrated
+CodeIgniter|Software & Dev Tools|unrated
+CakePHP|Software & Dev Tools|unrated
+Spring Boot|Software & Dev Tools|unrated
+Ruby on Rails|Software & Dev Tools|unrated
+Phoenix Framework|Software & Dev Tools|unrated
+Blazor|Software & Dev Tools|unrated
+Flutter|Software & Dev Tools|unrated
+Ionic|Software & Dev Tools|unrated
+Electron|Software & Dev Tools|unrated
+Tauri|Software & Dev Tools|unrated
+Capacitor|Software & Dev Tools|unrated
+NativeScript|Software & Dev Tools|unrated
+Expo|Software & Dev Tools|unrated
+Tailwind CSS|Software & Dev Tools|unrated
+Bootstrap|Software & Dev Tools|unrated
+Bulma|Software & Dev Tools|unrated
+Material Design|Software & Dev Tools|unrated
+Chakra UI|Software & Dev Tools|unrated
+Ant Design|Software & Dev Tools|unrated
+MUI|Software & Dev Tools|unrated
+Radix UI|Software & Dev Tools|unrated
+shadcn/ui|Software & Dev Tools|unrated
+Mantine|Software & Dev Tools|unrated
+daisyUI|Software & Dev Tools|unrated
+UnoCSS|Software & Dev Tools|unrated
+Vuetify|Software & Dev Tools|unrated
+Quasar|Software & Dev Tools|unrated
+Three.js|Software & Dev Tools|unrated
+Babylon.js|Software & Dev Tools|unrated
+D3|Software & Dev Tools|unrated
+Chart.js|Software & Dev Tools|unrated
+Redux|Software & Dev Tools|unrated
+MobX|Software & Dev Tools|unrated
+Recoil|Software & Dev Tools|unrated
+Zod|Software & Dev Tools|unrated
+Axios|Software & Dev Tools|unrated
+Lodash|Software & Dev Tools|unrated
+Webpack|Software & Dev Tools|unrated
+Vite|Software & Dev Tools|unrated
+rollup.js|Software & Dev Tools|unrated
+esbuild|Software & Dev Tools|unrated
+Babel|Software & Dev Tools|unrated
+ESLint|Software & Dev Tools|unrated
+Prettier|Software & Dev Tools|unrated
+Jest|Software & Dev Tools|unrated
+Vitest|Software & Dev Tools|unrated
+Mocha|Software & Dev Tools|unrated
+Cypress|Software & Dev Tools|unrated
+Selenium|Software & Dev Tools|unrated
+Puppeteer|Software & Dev Tools|unrated
+Storybook|Software & Dev Tools|unrated
+Jasmine|Software & Dev Tools|unrated
+Pytest|Software & Dev Tools|unrated
+JUnit5|Software & Dev Tools|unrated
+Postman|Software & Dev Tools|unrated
+Swagger|Software & Dev Tools|unrated
+Insomnia|Software & Dev Tools|unrated
+Hoppscotch|Software & Dev Tools|unrated
+Bruno|Software & Dev Tools|unrated
+MySQL|Software & Dev Tools|unrated
+PostgreSQL|Software & Dev Tools|unrated
+SQLite|Software & Dev Tools|unrated
+MongoDB|Software & Dev Tools|unrated
+Redis|Software & Dev Tools|unrated
+MariaDB|Software & Dev Tools|unrated
+Neo4j|Software & Dev Tools|unrated
+Apache Cassandra|Software & Dev Tools|unrated
+Cockroach Labs|Software & Dev Tools|unrated
+ClickHouse|Software & Dev Tools|unrated
+Elasticsearch|Software & Dev Tools|unrated
+InfluxDB|Software & Dev Tools|unrated
+Apache CouchDB|Software & Dev Tools|unrated
+Firebase|Software & Dev Tools|unrated
+Supabase|Software & Dev Tools|unrated
+PlanetScale|Software & Dev Tools|unrated
+DuckDB|Software & Dev Tools|unrated
+Couchbase|Software & Dev Tools|unrated
+ArangoDB|Software & Dev Tools|unrated
+TiDB|Software & Dev Tools|unrated
+SurrealDB|Software & Dev Tools|unrated
+Prisma|Software & Dev Tools|unrated
+Drizzle|Software & Dev Tools|unrated
+Sequelize|Software & Dev Tools|unrated
+TypeORM|Software & Dev Tools|unrated
+SQLAlchemy|Software & Dev Tools|unrated
+Mongoose|Software & Dev Tools|unrated
+Docker|Software & Dev Tools|unrated
+Kubernetes|Software & Dev Tools|unrated
+Terraform|Software & Dev Tools|unrated
+Ansible|Software & Dev Tools|unrated
+Jenkins|Software & Dev Tools|unrated
+GitHub|Software & Dev Tools|unrated
+GitLab|Software & Dev Tools|unrated
+Bitbucket|Software & Dev Tools|unrated
+Git|Software & Dev Tools|unrated
+CircleCI|Software & Dev Tools|unrated
+Travis CI|Software & Dev Tools|unrated
+Helm|Software & Dev Tools|unrated
+Podman|Software & Dev Tools|unrated
+Vagrant|Software & Dev Tools|unrated
+Packer|Software & Dev Tools|unrated
+Pulumi|Software & Dev Tools|unrated
+Argo|Software & Dev Tools|unrated
+Istio|Software & Dev Tools|unrated
+NGINX|Software & Dev Tools|unrated
+Apache|Software & Dev Tools|unrated
+Caddy|Software & Dev Tools|unrated
+HAProxy|Software & Dev Tools|unrated
+Traefik Proxy|Software & Dev Tools|unrated
+Cloudflare|Software & Dev Tools|unrated
+Vercel|Software & Dev Tools|unrated
+Netlify|Software & Dev Tools|unrated
+DigitalOcean|Software & Dev Tools|unrated
+Vultr|Software & Dev Tools|unrated
+Hetzner|Software & Dev Tools|unrated
+Fly.io|Software & Dev Tools|unrated
+Render|Software & Dev Tools|unrated
+Railway|Software & Dev Tools|unrated
+Alibaba Cloud|Software & Dev Tools|unrated
+Google Cloud|Software & Dev Tools|unrated
+OVH|Software & Dev Tools|unrated
+Scaleway|Software & Dev Tools|unrated
+Akamai|Software & Dev Tools|unrated
+Fastly|Software & Dev Tools|unrated
+IntelliJ IDEA|Software & Dev Tools|unrated
+PyCharm|Software & Dev Tools|unrated
+WebStorm|Software & Dev Tools|unrated
+PhpStorm|Software & Dev Tools|unrated
+GoLand|Software & Dev Tools|unrated
+CLion|Software & Dev Tools|unrated
+Rider|Software & Dev Tools|unrated
+RubyMine|Software & Dev Tools|unrated
+DataGrip|Software & Dev Tools|unrated
+Xcode|Software & Dev Tools|unrated
+Eclipse IDE|Software & Dev Tools|unrated
+Apache NetBeans IDE|Software & Dev Tools|unrated
+Sublime Text|Software & Dev Tools|unrated
+Vim|Software & Dev Tools|unrated
+Neovim|Software & Dev Tools|unrated
+GNU Emacs|Software & Dev Tools|unrated
+Notepad++|Software & Dev Tools|unrated
+Zed Industries|Software & Dev Tools|unrated
+Spyder IDE|Software & Dev Tools|unrated
+JetBrains|Software & Dev Tools|unrated
+Lapce|Software & Dev Tools|unrated
+Helix|Software & Dev Tools|unrated
+Nano|Software & Dev Tools|unrated
+Obsidian|Software & Dev Tools|unrated
+Logseq|Software & Dev Tools|unrated
+Evernote|Software & Dev Tools|unrated
+Todoist|Software & Dev Tools|unrated
+Trello|Software & Dev Tools|unrated
+Jira|Software & Dev Tools|unrated
+Confluence|Software & Dev Tools|unrated
+Asana|Software & Dev Tools|unrated
+Linear|Software & Dev Tools|unrated
+ClickUp|Software & Dev Tools|unrated
+Basecamp|Software & Dev Tools|unrated
+Miro|Software & Dev Tools|unrated
+Airtable|Software & Dev Tools|unrated
+Zapier|Software & Dev Tools|unrated
+IFTTT|Software & Dev Tools|unrated
+n8n|Software & Dev Tools|unrated
+Make|Software & Dev Tools|unrated
+Bitwarden|Software & Dev Tools|unrated
+1Password|Software & Dev Tools|unrated
+LastPass|Software & Dev Tools|unrated
+Dashlane|Software & Dev Tools|unrated
+KeePassXC|Software & Dev Tools|unrated
+Proton|Software & Dev Tools|unrated
+NordVPN|Software & Dev Tools|unrated
+ExpressVPN|Software & Dev Tools|unrated
+Surfshark|Software & Dev Tools|unrated
+Mullvad|Software & Dev Tools|unrated
+Tor Browser|Software & Dev Tools|unrated
+Element|Software & Dev Tools|unrated
+Matrix|Software & Dev Tools|unrated
+Mattermost|Software & Dev Tools|unrated
+Webex|Software & Dev Tools|unrated
+Google Chrome|Software & Dev Tools|unrated
+Firefox|Software & Dev Tools|unrated
+Safari|Software & Dev Tools|unrated
+Opera|Software & Dev Tools|unrated
+Brave|Software & Dev Tools|unrated
+Vivaldi|Software & Dev Tools|unrated
+Arc|Software & Dev Tools|unrated
+DuckDuckGo|Software & Dev Tools|unrated
+Ecosia|Software & Dev Tools|unrated
+LibreWolf|Software & Dev Tools|unrated
+Zen Browser|Software & Dev Tools|unrated
+Floorp|Software & Dev Tools|unrated
+Avast|Software & Dev Tools|unrated
+Avira|Software & Dev Tools|unrated
+Bitdefender|Software & Dev Tools|unrated
+Kaspersky|Software & Dev Tools|unrated
+McAfee|Software & Dev Tools|unrated
+Norton|Software & Dev Tools|unrated
+Malwarebytes|Software & Dev Tools|unrated
+CCleaner|Software & Dev Tools|unrated
+Trend Micro|Software & Dev Tools|unrated
+Fortinet|Software & Dev Tools|unrated
+Palo Alto Networks|Software & Dev Tools|unrated
+Juniper Networks|Software & Dev Tools|unrated
+Okta|Software & Dev Tools|unrated
+Auth0|Software & Dev Tools|unrated
+Snyk|Software & Dev Tools|unrated
+Wireshark|Software & Dev Tools|unrated
+Metasploit|Software & Dev Tools|unrated
+Burp Suite|Software & Dev Tools|unrated
+Let's Encrypt|Software & Dev Tools|unrated
+OpenSSL|Software & Dev Tools|unrated
+WireGuard|Software & Dev Tools|unrated
+OpenVPN|Software & Dev Tools|unrated
+VLC media player|Software & Dev Tools|unrated
+GIMP|Software & Dev Tools|unrated
+Blender|Software & Dev Tools|unrated
+Inkscape|Software & Dev Tools|unrated
+Krita|Software & Dev Tools|unrated
+Audacity|Software & Dev Tools|unrated
+LibreOffice|Software & Dev Tools|unrated
+Thunderbird|Software & Dev Tools|unrated
+7Zip|Software & Dev Tools|unrated
+FileZilla|Software & Dev Tools|unrated
+Box|Software & Dev Tools|unrated
+MEGA|Software & Dev Tools|unrated
+Nextcloud|Software & Dev Tools|unrated
+ownCloud|Software & Dev Tools|unrated
+Syncthing|Software & Dev Tools|unrated
+Plex|Software & Dev Tools|unrated
+Jellyfin|Software & Dev Tools|unrated
+Kodi|Software & Dev Tools|unrated
+Home Assistant|Software & Dev Tools|unrated
+WordPress|Software & Dev Tools|unrated
+Drupal|Software & Dev Tools|unrated
+Joomla|Software & Dev Tools|unrated
+Ghost|Software & Dev Tools|unrated
+Wix|Software & Dev Tools|unrated
+Squarespace|Software & Dev Tools|unrated
+Webflow|Software & Dev Tools|unrated
+Mailchimp|Software & Dev Tools|unrated
+HubSpot|Software & Dev Tools|unrated
+Zendesk|Software & Dev Tools|unrated
+Intercom|Software & Dev Tools|unrated
+Vonage|Software & Dev Tools|unrated
+Sentry|Software & Dev Tools|unrated
+Datadog|Software & Dev Tools|unrated
+New Relic|Software & Dev Tools|unrated
+Prometheus|Software & Dev Tools|unrated
+Sketch|Software & Dev Tools|unrated
+Framer|Software & Dev Tools|unrated
+Penpot|Software & Dev Tools|unrated
+Gradle|Software & Dev Tools|unrated
+Apache Maven|Software & Dev Tools|unrated
+CMake|Software & Dev Tools|unrated
+Bazel|Software & Dev Tools|unrated
+npm|Software & Dev Tools|unrated
+pnpm|Software & Dev Tools|unrated
+Yarn|Software & Dev Tools|unrated
+Homebrew|Software & Dev Tools|unrated
+Chocolatey|Software & Dev Tools|unrated
+NuGet|Software & Dev Tools|unrated
+PyPI|Software & Dev Tools|unrated
+RubyGems|Software & Dev Tools|unrated
+Packagist|Software & Dev Tools|unrated
+Composer|Software & Dev Tools|unrated
+Poetry|Software & Dev Tools|unrated
+Conda-Forge|Software & Dev Tools|unrated
+Codecov|Software & Dev Tools|unrated
+SonarQube Server|Software & Dev Tools|unrated
+Codacy|Software & Dev Tools|unrated
+CodeSandbox|Software & Dev Tools|unrated
+StackBlitz|Software & Dev Tools|unrated
+Glitch|Software & Dev Tools|unrated
+JSFiddle|Software & Dev Tools|unrated
+Hashnode|Software & Dev Tools|unrated
+dev.to|Software & Dev Tools|unrated
+freeCodeCamp|Software & Dev Tools|unrated
+Codecademy|Software & Dev Tools|unrated
+Udemy|Software & Dev Tools|unrated
+Coursera|Software & Dev Tools|unrated
+edX|Software & Dev Tools|unrated
+Khan Academy|Software & Dev Tools|unrated
+LeetCode|Software & Dev Tools|unrated
+HackerRank|Software & Dev Tools|unrated
+Codeforces|Software & Dev Tools|unrated

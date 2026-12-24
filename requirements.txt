@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+pillow
+cairosvg
+matplotlib
+gradio>=5
+streamlit>=1.40
+# optional - only for CLIP embeddings (python extract_features.py --clip)
+# torch
+# transformers
+# optional - UMAP projection instead of t-SNE
+# umap-learn

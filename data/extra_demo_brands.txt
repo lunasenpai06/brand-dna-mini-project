@@ -1,0 +1,33 @@
+# extra brands that exist in Simple Icons (title|industry|tier) — subjective labels, see README
+Alfa Romeo|Automotive|premium
+Citroën|Automotive|mass
+Dacia|Automotive|mass
+SEAT|Automotive|mass
+Opel|Automotive|mass
+Jeep|Automotive|mass
+Chrysler|Automotive|mass
+Cadillac|Automotive|premium
+Acura|Automotive|premium
+Infiniti|Automotive|premium
+Mitsubishi|Automotive|mass
+Koenigsegg|Automotive|luxury
+Polestar|Automotive|premium
+Lucid|Automotive|premium
+Vespa|Lifestyle|premium
+Zalando|Fashion|mass
+Revolut|Technology|mass
+Wise|Technology|mass
+Qantas|Lifestyle|premium
+Ryanair|Lifestyle|mass
+easyJet|Lifestyle|mass
+Garmin|Technology|premium
+Fitbit|Technology|mass
+Sonos|Technology|premium
+Bosch|Technology|mass
+Siemens|Technology|mass
+Pandora|Fashion|premium
+Canva|Technology|mass
+Figma|Technology|mass
+Notion|Technology|mass
+Strava|Lifestyle|mass
+Rakuten|Technology|mass

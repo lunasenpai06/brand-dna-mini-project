@@ -1,0 +1,458 @@
+{
+ "combined": {
+  "industry": {
+   "cohesion": {
+    "within": 0.19562926361679822,
+    "between": 0.18128214858801883,
+    "diff": 0.01434711502877939,
+    "p": 0.0004997501249375312
+   },
+   "knn5": [
+    0.21064996084573218,
+    0.28660924040720437
+   ],
+   "cluster_nmi": 0.04981851723919776,
+   "cluster_ari": 0.02337351374639831
+  },
+  "tier": {
+   "cohesion": {
+    "within": 0.18386466586091926,
+    "between": 0.18087957858746764,
+    "diff": 0.00298508727345162,
+    "p": 0.17891054472763618
+   },
+   "knn5": [
+    0.8935003915426781,
+    0.9013312451057165
+   ],
+   "cluster_nmi": 0.018198451279741148,
+   "cluster_ari": 0.007334139050448842
+  },
+  "luxury_vs_mass_within_automotive": {
+   "cohesion": {
+    "within": 0.22212248092112571,
+    "between": 0.2203423262922029,
+    "diff": 0.0017801546289228087,
+    "p": 0.431784107946027
+   },
+   "knn5": [
+    0.8260869565217391,
+    0.8405797101449275
+   ]
+  },
+  "cross_industry_pairs": [
+   [
+    "Target",
+    "Lifestyle",
+    "AirAsia",
+    "Mobility & Transport",
+    0.9668468307356272
+   ],
+   [
+    "OKX",
+    "Fintech & Crypto",
+    "IFTTT",
+    "Software & Dev Tools",
+    0.9602395191143329
+   ],
+   [
+    "Canva",
+    "Technology",
+    "Xero",
+    "Fintech & Crypto",
+    0.9556463862530599
+   ],
+   [
+    "Redbubble",
+    "Internet & Social",
+    "Couchbase",
+    "Software & Dev Tools",
+    0.9524687192633594
+   ],
+   [
+    "Ticketmaster",
+    "Internet & Social",
+    "Coinbase",
+    "Fintech & Crypto",
+    0.9507591487080157
+   ],
+   [
+    "Flipboard",
+    "Internet & Social",
+    "npm",
+    "Software & Dev Tools",
+    0.9505992036417297
+   ],
+   [
+    "BuzzFeed",
+    "Internet & Social",
+    "Postman",
+    "Software & Dev Tools",
+    0.949695091961549
+   ],
+   [
+    "Redbubble",
+    "Internet & Social",
+    "MEGA",
+    "Software & Dev Tools",
+    0.949482311233167
+   ],
+   [
+    "Target",
+    "Lifestyle",
+    "Cloudera",
+    "AI & Data",
+    0.9492425774374922
+   ],
+   [
+    "Kongregate",
+    "Gaming",
+    "npm",
+    "Software & Dev Tools",
+    0.9444649336482802
+   ]
+  ]
+ },
+ "colour": {
+  "industry": {
+   "cohesion": {
+    "within": 0.08323086988593782,
+    "between": 0.08048810763089866,
+    "diff": 0.002742762255039166,
+    "p": 0.10994502748625687
+   },
+   "knn5": [
+    0.1855912294440094,
+    0.28660924040720437
+   ],
+   "cluster_nmi": 0.04552763766035457,
+   "cluster_ari": 0.005412132646743074
+  },
+  "tier": {
+   "cohesion": {
+    "within": 0.07864156801263746,
+    "between": 0.09089351038709075,
+    "diff": -0.01225194237445329,
+    "p": 0.9945027486256871
+   },
+   "knn5": [
+    0.8864526233359437,
+    0.9013312451057165
+   ],
+   "cluster_nmi": 0.01897449155228664,
+   "cluster_ari": -0.0005024585691985046
+  },
+  "luxury_vs_mass_within_automotive": {
+   "cohesion": {
+    "within": 0.12008284552710037,
+    "between": 0.11787976397607372,
+    "diff": 0.0022030815510266505,
+    "p": 0.4397801099450275
+   },
+   "knn5": [
+    0.7391304347826086,
+    0.8405797101449275
+   ]
+  },
+  "cross_industry_pairs": [
+   [
+    "Last.fm",
+    "Internet & Social",
+    "Apache Spark",
+    "AI & Data",
+    0.9999999719342296
+   ],
+   [
+    "Motorola",
+    "Hardware & Electronics",
+    "rollup.js",
+    "Software & Dev Tools",
+    0.9999998156710967
+   ],
+   [
+    "EA",
+    "Gaming",
+    "Paperspace",
+    "AI & Data",
+    0.9999997422464791
+   ],
+   [
+    "Last.fm",
+    "Internet & Social",
+    "Ubuntu",
+    "Operating Systems",
+    0.9999997306396777
+   ],
+   [
+    "Flipkart",
+    "Technology",
+    "Jira",
+    "Software & Dev Tools",
+    0.9999996552004421
+   ],
+   [
+    "Apache Spark",
+    "AI & Data",
+    "Ubuntu",
+    "Operating Systems",
+    0.9999996274733701
+   ],
+   [
+    "Teradata",
+    "AI & Data",
+    "TiDB",
+    "Software & Dev Tools",
+    0.9999995226851757
+   ],
+   [
+    "Target",
+    "Lifestyle",
+    "Dota 2",
+    "Gaming",
+    0.9999995126205828
+   ],
+   [
+    "Patreon",
+    "Internet & Social",
+    "Suno",
+    "AI & Data",
+    0.9999995047842869
+   ],
+   [
+    "Humble Bundle",
+    "Gaming",
+    "CCleaner",
+    "Software & Dev Tools",
+    0.9999994562240081
+   ]
+  ]
+ },
+ "shape": {
+  "industry": {
+   "cohesion": {
+    "within": 0.38560619951314556,
+    "between": 0.3717892663472278,
+    "diff": 0.013816933165917755,
+    "p": 0.0004997501249375312
+   },
+   "knn5": [
+    0.21613155833985903,
+    0.28660924040720437
+   ],
+   "cluster_nmi": 0.04344382184808842,
+   "cluster_ari": 0.01829196298499249
+  },
+  "tier": {
+   "cohesion": {
+    "within": 0.3752505366736214,
+    "between": 0.36703801771436173,
+    "diff": 0.008212518959259674,
+    "p": 0.09245377311344327
+   },
+   "knn5": [
+    0.8841033672670321,
+    0.9013312451057165
+   ],
+   "cluster_nmi": 0.016662845608631176,
+   "cluster_ari": 0.005016832702110874
+  },
+  "luxury_vs_mass_within_automotive": {
+   "cohesion": {
+    "within": 0.39084283697139677,
+    "between": 0.37483456068663146,
+    "diff": 0.01600827628476531,
+    "p": 0.20789605197401298
+   },
+   "knn5": [
+    0.8405797101449275,
+    0.8405797101449275
+   ]
+  },
+  "cross_industry_pairs": [
+   [
+    "Target",
+    "Lifestyle",
+    "Zen Browser",
+    "Software & Dev Tools",
+    0.9831735109954368
+   ],
+   [
+    "Yamaha Motor Corporation",
+    "Automotive",
+    "Yamaha Corporation",
+    "Hardware & Electronics",
+    0.9824593866471165
+   ],
+   [
+    "OKX",
+    "Fintech & Crypto",
+    "IFTTT",
+    "Software & Dev Tools",
+    0.9705050645949622
+   ],
+   [
+    "Lydia",
+    "Fintech & Crypto",
+    "Ansible",
+    "Software & Dev Tools",
+    0.9631492345482996
+   ],
+   [
+    "Optuna",
+    "AI & Data",
+    "Zen Browser",
+    "Software & Dev Tools",
+    0.9558660556439295
+   ],
+   [
+    "Cloudera",
+    "AI & Data",
+    "Coursera",
+    "Software & Dev Tools",
+    0.9527744622300804
+   ],
+   [
+    "Land Rover",
+    "Automotive",
+    "PHP",
+    "Software & Dev Tools",
+    0.9518115025128614
+   ],
+   [
+    "Target",
+    "Lifestyle",
+    "Coursera",
+    "Software & Dev Tools",
+    0.9510399773504564
+   ],
+   [
+    "Dell",
+    "Hardware & Electronics",
+    "osu!",
+    "Gaming",
+    0.9508552106720713
+   ],
+   [
+    "Target",
+    "Lifestyle",
+    "Gumroad",
+    "Fintech & Crypto",
+    0.949034992348276
+   ]
+  ]
+ },
+ "design": {
+  "industry": {
+   "cohesion": {
+    "within": 0.03730570823478941,
+    "between": -0.0018057634315957103,
+    "diff": 0.03911147166638512,
+    "p": 0.0004997501249375312
+   },
+   "knn5": [
+    0.240407204385278,
+    0.28660924040720437
+   ],
+   "cluster_nmi": 0.05178463540646287,
+   "cluster_ari": 0.019522092624939313
+  },
+  "tier": {
+   "cohesion": {
+    "within": 0.008022272109866157,
+    "between": -0.015390567196615608,
+    "diff": 0.023412839306481765,
+    "p": 0.0004997501249375312
+   },
+   "knn5": [
+    0.8880187940485513,
+    0.9013312451057165
+   ],
+   "cluster_nmi": 0.0205772346644561,
+   "cluster_ari": 0.0012306384493689588
+  },
+  "luxury_vs_mass_within_automotive": {
+   "cohesion": {
+    "within": 0.08603937654030402,
+    "between": 0.11415932274899082,
+    "diff": -0.028119946208686797,
+    "p": 0.8505747126436781
+   },
+   "knn5": [
+    0.855072463768116,
+    0.8405797101449275
+   ]
+  },
+  "cross_industry_pairs": [
+   [
+    "Naver",
+    "Internet & Social",
+    "Cash App",
+    "Fintech & Crypto",
+    0.9926407139732983
+   ],
+   [
+    "Metacritic",
+    "Gaming",
+    "Paperspace",
+    "AI & Data",
+    0.9919592668006675
+   ],
+   [
+    "SumUp",
+    "Fintech & Crypto",
+    "IntelliJ IDEA",
+    "Software & Dev Tools",
+    0.9894341436400204
+   ],
+   [
+    "Telegram",
+    "Internet & Social",
+    "Mantine",
+    "Software & Dev Tools",
+    0.9886659425702023
+   ],
+   [
+    "9GAG",
+    "Internet & Social",
+    "Cursor",
+    "AI & Data",
+    0.9884034331870196
+   ],
+   [
+    "easyJet",
+    "Mobility & Transport",
+    "Discover",
+    "Fintech & Crypto",
+    0.9866748229076995
+   ],
+   [
+    "Redbubble",
+    "Internet & Social",
+    "MEGA",
+    "Software & Dev Tools",
+    0.9864879997701295
+   ],
+   [
+    "Monero",
+    "Fintech & Crypto",
+    "OpenVPN",
+    "Software & Dev Tools",
+    0.9862977896696523
+   ],
+   [
+    "SEAT",
+    "Automotive",
+    "PyCharm",
+    "Software & Dev Tools",
+    0.986180627984185
+   ],
+   [
+    "MX Linux",
+    "Operating Systems",
+    "GoLand",
+    "Software & Dev Tools",
+    0.9861074683838135
+   ]
+  ]
+ }
+}
